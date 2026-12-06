@@ -1,5 +1,35 @@
 [
     {
+    "quizName": "HARRY POTTER",
+    "date": "1.12.2026",
+    "points": 34.5,
+    "position": 16,
+    "description": "",
+    "photos": [],
+    "members": [
+      "Honzak",
+      "Ren",
+      "Simca",
+      "Honza"
+    ],
+    "totalTeams": 25,
+    "league": "PODZIMNÍ LIGA ROCKLE 2026"
+    {
+    "quizName": "HISTORICKÉ UDÁLOSTI",
+    "date": "17.11.2026",
+    "points": 34,
+    "position": 9,
+    "description": "",
+    "photos": [],
+    "members": [
+      "Terka",
+      "Radek",
+      "Kacka",
+      "Honza"
+    ],
+    "totalTeams": 15,
+    "league": "PODZIMNÍ LIGA ROCKLE 2026"
+    {
     "quizName": "VIDEO HERNÍ SPECIAL",
     "date": "10.11.2026",
     "points": 38,
